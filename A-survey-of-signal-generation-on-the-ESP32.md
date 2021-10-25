@@ -116,5 +116,13 @@ Jan Ostman demonstrates how to perform [[pulse-density modulation]] (PDM) on the
 
 - https://www.hackster.io/janost/audio-hacking-on-the-esp8266-fa9464
 
+## Other projects to be evaluated
+
+## Siesta0123 Port
+
+Siesta0123 seems to have gotten NTSC color to work using Bitlumi's original video out routines (untested)
+
+- https://github.com/siesta0123/DawnOfAV
+
 
 [pulse-density-modulation]: https://en.wikipedia.org/wiki/Pulse-density_modulation
