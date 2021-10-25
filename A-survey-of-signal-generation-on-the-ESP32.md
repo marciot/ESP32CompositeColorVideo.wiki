@@ -51,3 +51,55 @@ DavidAntliff demonstrates how to generate square waves from 10Hz to tens of MHz 
 perhipherals
 
 - https://github.com/DavidAntliff/esp32-dco
+
+## Bitluni's NTSC Composite
+
+Video    | Color?  | Audio        | Sketch?
+---------|---------| ------------ |---------
+I2C, DAC | N/A     | No           | Yes
+
+Bitluni demonstrates how to generate B&W NTSC graphics using the ESP32 and demonstrates the rendering of
+3D meshes.
+
+- https://bitluni.net/esp32-composite-video
+
+## Bitluni's Composite Audio
+
+Video    | Color?  | Audio        | Sketch?
+---------|---------| ------------ |---------
+I2C, DAC | N/A     | Timer        | Yes
+
+Bitluni's demonstrates how to use a timer interrupt to write audio samples.
+
+- https://bitluni.net/esp32-composite-audio
+
+## Bitluni's Color PAL
+
+Video    | Color?  | Audio        | Sketch?
+---------|---------| ------------ |---------
+I2S, DAC | Yes     | Timer        | Yes
+
+Bitluni demonstrates how to generate a color PAL signal.
+
+-- https://bitluni.net/esp32-color-pal
+
+## Bitluni's Space Shooter
+
+Video    | Color?  | Audio        | Sketch?
+---------|---------| ------------ |---------
+I2S, DAC | Yes     | Timer ISR    | Yes
+
+Bitluni demonstrates how to make a small arcade game.
+
+-- https://github.com/bitluni/ESP32SpaceShooter
+
+## rossumur's and PeterBarrett1976's ESP-8-BIT
+
+Video                       | Color?  | Audio        | Sketch?
+----------------------------|---------| -------------|---------
+Audio PPL ISR, I2S DMA, DAC | N/A     | LED PWM      | Yes
+
+Rossumur and Peter Barrett demonstrate how to use the Audio PPL peripheral to generate a color carrier
+in both PAL and NTSC, but end up having to use the LED PWM hardware for audio.
+
+- https://github.com/rossumur/esp_8_bit
