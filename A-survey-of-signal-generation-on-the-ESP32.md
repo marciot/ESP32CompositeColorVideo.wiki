@@ -116,7 +116,21 @@ Jan Ostman demonstrates how to perform [[pulse-density modulation]] (PDM) on the
 
 - https://www.hackster.io/janost/audio-hacking-on-the-esp8266-fa9464
 
-## Other projects to be evaluated
+# Projects repackaging these demos into a library
+
+## ESP_8_BIT_composite
+
+This project adapts the ESP_8_BIT code for use with the AdaFruit GFX library. Adapts the SEGA emulator's
+256 x 240 framebuffer with rgb332 colors
+
+- https://github.com/Roger-random/ESP_8_BIT_composite
+
+## ESPCompositeColorVideo
+
+This project adapts the ESP_8_BIT code to add NTSC color to Bitluni's previously published demos. Adapts
+the Atari emulator's 336 x 240 framebuffer with Atari palette colors
+
+# Other projects to be evaluated
 
 ## Siesta0123 Port
 
