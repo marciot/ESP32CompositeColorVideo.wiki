@@ -103,3 +103,16 @@ Rossumur and Peter Barrett demonstrate how to use the Audio PPL peripheral to ge
 in both PAL and NTSC, but end up having to use the LED PWM hardware for audio.
 
 - https://github.com/rossumur/esp_8_bit
+
+## Jan Ostman's Audio Hacking on the ESP8266
+
+Video                       | Color?  | Audio        | Sketch?
+----------------------------|---------| -------------|---------
+N/A                         | N/A     | I2S          | Yes
+
+Jan Ostman demonstrates how to perform [[pulse-density modulation]] (PDM) on the ESP8266 to generate sounds.
+
+- https://www.hackster.io/janost/audio-hacking-on-the-esp8266-fa9464
+
+
+[pulse-density-modulation]: https://en.wikipedia.org/wiki/Pulse-density_modulation
