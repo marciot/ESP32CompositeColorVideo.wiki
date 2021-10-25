@@ -104,6 +104,7 @@ in both PAL and NTSC, but end up having to use the LED PWM hardware for audio.
 
 - https://github.com/rossumur/esp_8_bit
 - Datasheet: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/ledc.html
+- Arduino: https://github.com/espressif/arduino-esp32/blob/master/cores/esp32/esp32-hal-ledc.h
 
 ## Jan Ostman's Audio Hacking on the ESP8266
 
