@@ -106,6 +106,18 @@ in both PAL and NTSC, but end up having to use the LED PWM hardware for audio.
 - Datasheet: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/ledc.html
 - Arduino: https://github.com/espressif/arduino-esp32/blob/master/cores/esp32/esp32-hal-ledc.h
 
+## Siesta0123 Port (NTSC, Color)
+
+Video                   | Color?  | Audio        | Sketch?
+------------------------|---------| -------------|---------
+Audio PPL, I2S DMA, DAC | Yes     | No           | Yes
+
+Siesta0123 was able to adapt Bitlumi's original PAL color routines to work with NTSC. Although the code is
+very different from ESP32_8_BIT, it seems to also work by enabling the Audio PPL. As a consequence, it
+suffers from the same audio limitation as the former.
+
+- https://github.com/siesta0123/DawnOfAV
+
 ## Jan Ostman's Audio Hacking on the ESP8266
 
 Video                       | Color?  | Audio        | Sketch?
@@ -132,12 +144,5 @@ the Atari emulator's 336 x 240 framebuffer with Atari's 255 color palette
 
 - https://github.com/marciot/ESP32CompositeColorVideo
 
-# Other projects to be evaluated
-
-## Siesta0123 Port (NTSC/PAL, Color)
-
-Siesta0123 seems to have gotten NTSC color to work using Bitlumi's original video out routines (untested)
-
-- https://github.com/siesta0123/DawnOfAV
 
 [pulse-density-modulation]: https://en.wikipedia.org/wiki/Pulse-density_modulation
