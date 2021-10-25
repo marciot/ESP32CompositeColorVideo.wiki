@@ -1,6 +1,6 @@
 # Projects Demonstrating Broadcast Techniques
 
-## Cnlohr's ESP8266 Demo
+## Cnlohr's ESP8266 Demo (NTSC, B&W and Color)
 
 Video    | Color? | Audio | Sketch?
 ---------|--------| ------|---------
@@ -52,7 +52,7 @@ perhipherals
 
 - https://github.com/DavidAntliff/esp32-dco
 
-## Bitluni's NTSC Composite
+## Bitluni's NTSC Composite (NTSC, B&W)
 
 Video    | Color?  | Audio        | Sketch?
 ---------|---------| ------------ |---------
@@ -63,7 +63,7 @@ Bitluni demonstrates how to generate B&W NTSC graphics using the ESP32 and demon
 
 - https://bitluni.net/esp32-composite-video
 
-## Bitluni's Composite Audio
+## Bitluni's Composite Video and Audio (NTSC, B&W)
 
 Video    | Color?  | Audio        | Sketch?
 ---------|---------| ------------ |---------
@@ -73,7 +73,7 @@ Bitluni's demonstrates how to use a timer interrupt to write audio samples.
 
 - https://bitluni.net/esp32-composite-audio
 
-## Bitluni's Color PAL
+## Bitluni's Color PAL (PAL, Color)
 
 Video    | Color?  | Audio        | Sketch?
 ---------|---------| ------------ |---------
@@ -83,7 +83,7 @@ Bitluni demonstrates how to generate a color PAL signal.
 
 -- https://bitluni.net/esp32-color-pal
 
-## Bitluni's Space Shooter
+## Bitluni's Space Shooter (PAL, Color)
 
 Video    | Color?  | Audio        | Sketch?
 ---------|---------| ------------ |---------
@@ -93,7 +93,7 @@ Bitluni demonstrates how to make a small arcade game.
 
 -- https://github.com/bitluni/ESP32SpaceShooter
 
-## rossumur's and PeterBarrett1976's ESP-8-BIT
+## rossumur's and PeterBarrett1976's ESP-8-BIT (NTSC/PAL, Color)
 
 Video                       | Color?  | Audio        | Sketch?
 ----------------------------|---------| -------------|---------
@@ -118,14 +118,14 @@ Jan Ostman demonstrates how to perform [[pulse-density modulation]] (PDM) on the
 
 # Projects repackaging these demos into a library
 
-## ESP_8_BIT_composite
+## ESP_8_BIT_composite (NTSC/PAL, Color)
 
 This project adapts the ESP_8_BIT code for use with the AdaFruit GFX library. Adapts the SEGA emulator's
 256 x 240 framebuffer with rgb332 colors
 
 - https://github.com/Roger-random/ESP_8_BIT_composite
 
-## ESPCompositeColorVideo
+## ESPCompositeColorVideo (NTSC/PAL, Color)
 
 This project adapts the ESP_8_BIT code to add NTSC color to Bitluni's previously published demos. Adapts
 the Atari emulator's 336 x 240 framebuffer with Atari's 255 color palette
@@ -134,7 +134,7 @@ the Atari emulator's 336 x 240 framebuffer with Atari's 255 color palette
 
 # Other projects to be evaluated
 
-## Siesta0123 Port
+## Siesta0123 Port (NTSC/PAL, Color)
 
 Siesta0123 seems to have gotten NTSC color to work using Bitlumi's original video out routines (untested)
 
