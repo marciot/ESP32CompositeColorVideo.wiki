@@ -103,6 +103,7 @@ Rossumur and Peter Barrett demonstrate how to use the Audio PPL peripheral to ge
 in both PAL and NTSC, but end up having to use the LED PWM hardware for audio.
 
 - https://github.com/rossumur/esp_8_bit
+- Datasheet: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/ledc.html
 
 ## Jan Ostman's Audio Hacking on the ESP8266
 
