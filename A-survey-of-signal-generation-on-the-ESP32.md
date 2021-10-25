@@ -128,7 +128,9 @@ This project adapts the ESP_8_BIT code for use with the AdaFruit GFX library. Ad
 ## ESPCompositeColorVideo
 
 This project adapts the ESP_8_BIT code to add NTSC color to Bitluni's previously published demos. Adapts
-the Atari emulator's 336 x 240 framebuffer with Atari palette colors
+the Atari emulator's 336 x 240 framebuffer with Atari's 255 color palette
+
+- https://github.com/marciot/ESP32CompositeColorVideo
 
 # Other projects to be evaluated
 
@@ -137,6 +139,5 @@ the Atari emulator's 336 x 240 framebuffer with Atari palette colors
 Siesta0123 seems to have gotten NTSC color to work using Bitlumi's original video out routines (untested)
 
 - https://github.com/siesta0123/DawnOfAV
-
 
 [pulse-density-modulation]: https://en.wikipedia.org/wiki/Pulse-density_modulation
