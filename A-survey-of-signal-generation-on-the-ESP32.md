@@ -118,6 +118,13 @@ suffers from the same audio limitation as the former.
 
 - https://github.com/siesta0123/DawnOfAV
 
+## FabGL (NTSC/PAL, Color)
+
+FabGL now supports many different NTSC and PAL standards
+
+https://www.reddit.com/r/esp32/comments/un8rx1/fabgl_now_supports_pal_ntsc_composite_video/
+https://github.com/fdivitto/FabGL/blob/1ad27134a17275dafe86a685be7389d7a49339fb/src/devdrivers/cvbsgenerator.cpp
+
 ## Jan Ostman's Audio Hacking on the ESP8266
 
 Video                       | Color?  | Audio        | Sketch?
